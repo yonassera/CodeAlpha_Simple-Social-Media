@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - AlphaNet</title>
+    <link rel="stylesheet" href="../public/css/auth.css" />
+    <link rel="stylesheet" href="../public/css/index.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="logo-container">
+        <div class="logo">
+          <div class="logo-img">A</div>
+          <h2 class="logo-txt">AlphaNet</h2>
+        </div>
+      </div>
+      <form class="reg-form">
+        <h2 class="form-title">Create Account</h2>
+        <div class="field">
+          <label for="fname">Full Name</label>
+          <input
+            required
+            type="text"
+            name="fname"
+            id="fname"
+            class="text-box"
+            placeholder="Enter your full name"
+          />
+        </div>
+        <div class="field">
+          <label for="username">Username</label>
+          <input
+            required
+            type="text"
+            name="username"
+            id="username"
+            class="text-box"
+            placeholder="Enter your username"
+          />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input
+            required
+            type="email"
+            name="email"
+            id="email"
+            class="text-box"
+            placeholder="Enter your email"
+          />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input
+            required
+            type="password"
+            name="password"
+            id="password"
+            class="text-box"
+            placeholder="Enter your password"
+          />
+        </div>
+        <div class="field">
+          <label for="bio">Bio</label>
+          <textarea
+            id="bio"
+            name="bio"
+            placeholder="Tell us about your self"
+            class="text-area"
+          ></textarea>
+        </div>
+        <p class="message">This is message</p>
+        <button class="btn">Create Account</button>
+        <div class="page-forward sec-text">
+          Already have an account?
+          <a style="text-decoration: none" href="./login.html">Sign In</a>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

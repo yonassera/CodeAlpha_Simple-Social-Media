@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.main-container {
+    padding: 20px;
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.logo {
+    flex-direction: column;
+    gap: 10px !important;
+}
+
+.logo-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 15px !important;
+    font-size: 2.5rem !important;
+}
+
+.logo-txt {
+    font-size: 2rem;
+}

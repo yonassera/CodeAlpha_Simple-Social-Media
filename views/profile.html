@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile - AlphaNet</title>
+    <link rel="stylesheet" href="../public/css/index.css" />
+    <link rel="stylesheet" href="../public/css/profile.css" />
+  </head>
+  <body>
+    <div class="setting">
+      <div class="setting-container">
+        <h2>Settings</h2>
+        <form class="edit-profile-form">
+          <h3>Edit Profile</h3>
+          <div class="field">
+            <label for="fname">Full Name</label>
+            <input
+              required
+              type="text"
+              name="fname"
+              id="fname"
+              class="text-box"
+              value="Yonas Sera"
+              placeholder="Enter your full name"
+            />
+          </div>
+          <div class="field">
+            <label for="username">Username</label>
+            <input
+              required
+              type="text"
+              name="username"
+              id="username"
+              class="text-box"
+              value="yonas"
+              placeholder="Enter your username"
+            />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input
+              required
+              type="email"
+              name="email"
+              id="email"
+              class="text-box"
+              value="jonassera1996@gmail.com"
+              placeholder="Enter your email"
+            />
+          </div>
+          <div class="field">
+            <label for="bio">Bio</label>
+            <textarea
+              id="bio"
+              name="bio"
+              placeholder="Tell us about your self"
+              class="text-area"
+            >
+Full Stack Developer | Mobile Application Developer</textarea
+            >
+          </div>
+          <button class="btn" style="align-self: flex-start">
+            Save Changes
+          </button>
+        </form>
+
+        <div class="danger-zone">
+          <h2 style="color: red">Danger Zone</h2>
+          <p class="sec-text">
+            Once you delete your account, there is no going back.
+          </p>
+          <button class="btn btn-danger" style="align-self: flex-start">
+            Delete Account
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="modal">
+      <div class="popup follow-stat-popup">
+        <div class="popup-header">
+          <h2>Followers/ing</h2>
+          <svg
+            class="close-popup"
+            xmlns="http://www.w3.org/2000/svg"
+            height="30px"
+            viewBox="0 -960 960 960"
+            width="30px"
+            fill="#657786"
+          >
+            <path
+              d="m336-280-56-56 144-144-144-143 56-56 144 144 143-144 56 56-144 143 144 144-56 56-143-144-144 144Z"
+            />
+          </svg>
+        </div>
+
+        <div class="popup-content">
+          <div class="person-container">
+            <div class="person">
+              <div class="profile">AB</div>
+              <div class="person-info">
+                <h4 class="person-name">Abebe Kebede</h4>
+                <h5 class="username">@yonas</h5>
+              </div>
+            </div>
+            <!-- <button class="btn">Follow</button> -->
+            <button class="btn sec-btn">Following</button>
+          </div>
+          <div class="person-container">
+            <div class="person">
+              <div class="profile">AB</div>
+              <div class="person-info">
+                <h4 class="person-name">Abebe Kebede</h4>
+                <h5 class="username">@yonas</h5>
+              </div>
+            </div>
+            <!-- <button class="btn">Follow</button> -->
+            <button class="btn sec-btn">Following</button>
+          </div>
+          <div class="person-container">
+            <div class="person">
+              <div class="profile">AB</div>
+              <div class="person-info">
+                <h4 class="person-name">Abebe Kebede</h4>
+                <h5 class="username">@yonas</h5>
+              </div>
+            </div>
+            <!-- <button class="btn">Follow</button> -->
+            <button class="btn sec-btn">Following</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="header">
+      <div class="header-container">
+        <div class="logo">
+          <div class="logo-img">A</div>
+          <h2 class="logo-txt">AlphaNet</h2>
+        </div>
+
+        <div class="search-bar">
+          <input
+            class="text-box search-box"
+            type="text"
+            placeholder="Search users..."
+          />
+          <div class="popup-menu search-result">
+            <div class="menu-option person">
+              <div class="profile">AB</div>
+              <div class="person-info">
+                <h4 class="person-name">Abebe Kebede</h4>
+                <h5 class="username">@yonas</h5>
+              </div>
+            </div>
+
+            <div class="menu-option person">
+              <div class="profile">AB</div>
+              <div class="person-info">
+                <h4 class="person-name">Alemu Kassie</h4>
+                <h5 class="username">@yonas</h5>
+              </div>
+            </div>
+
+            <div class="menu-option person">
+              <div class="profile">
+                <span class="initial-name" data-id="">AB</span>
+              </div>
+              <div class="person-info">
+                <h4 class="person-name">Bereket Simeneh</h4>
+                <h5 class="username">@yonas</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-btn-container">
+          <div class="nav-btn">
+            <svg
+              class="home-btn"
+              xmlns="http://www.w3.org/2000/svg"
+              height="30px"
+              viewBox="0 -960 960 960"
+              width="30px"
+              fill="#1da1f2"
+            >
+              <path
+                d="M160-120v-480l320-240 320 240v480H560v-280H400v280H160Z"
+              />
+            </svg>
+
+            <div class="profile profile-btn" data-id="">YS</div>
+          </div>
+          <div class="popup-menu profile-menu">
+            <div class="menu-option">My Profile</div>
+            <div class="menu-option">Setting</div>
+            <div class="menu-option">Signout</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-body">
+      <div class="profile-header">
+        <div class="profile-page-banner"></div>
+        <div class="profile-icon-container">
+          <div class="profile profile-icon" data-id="">YS</div>
+        </div>
+        <div class="profile-detail">
+          <div>
+            <div class="name-header">
+              <div class="profile-person-name">Yonas Sera</div>
+              <!-- <button class="btn">Follow</button> -->
+              <!-- <button class="btn sec-btn">Following</button> -->
+              <button class="btn">Edit Profile</button>
+            </div>
+            <div class="username">@yonas</div>
+          </div>
+
+          <div class="profile-bio">
+            Full Stack Developer | Mobile Application Developer
+          </div>
+          <div class="extra-info">
+            <div class="profile-email sec-text">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#657786"
+              >
+                <path
+                  d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z"
+                />
+              </svg>
+              jonassera1996@gmail.com
+            </div>
+            <div class="profile-date sec-text">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="#657786"
+              >
+                <path
+                  d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Zm280 240q-17 0-28.5-11.5T440-440q0-17 11.5-28.5T480-480q17 0 28.5 11.5T520-440q0 17-11.5 28.5T480-400Zm-188.5-11.5Q280-423 280-440t11.5-28.5Q303-480 320-480t28.5 11.5Q360-457 360-440t-11.5 28.5Q337-400 320-400t-28.5-11.5ZM640-400q-17 0-28.5-11.5T600-440q0-17 11.5-28.5T640-480q17 0 28.5 11.5T680-440q0 17-11.5 28.5T640-400ZM480-240q-17 0-28.5-11.5T440-280q0-17 11.5-28.5T480-320q17 0 28.5 11.5T520-280q0 17-11.5 28.5T480-240Zm-188.5-11.5Q280-263 280-280t11.5-28.5Q303-320 320-320t28.5 11.5Q360-297 360-280t-11.5 28.5Q337-240 320-240t-28.5-11.5ZM640-240q-17 0-28.5-11.5T600-280q0-17 11.5-28.5T640-320q17 0 28.5 11.5T680-280q0 17-11.5 28.5T640-240Z"
+                />
+              </svg>
+              Joined July 26
+            </div>
+          </div>
+          <div class="profile-stat">
+            <div class="stat post-stat">
+              <p class="post-count">1</p>
+              <p class="sec-text">posts</p>
+            </div>
+            <div class="stat follower-stat">
+              <p class="follower-count">1</p>
+              <p class="sec-text">followers</p>
+            </div>
+            <div class="stat following-stat">
+              <p class="following-count">1</p>
+              <p class="sec-text">following</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="post-title">Posts</div>
+
+      <div class="posts">
+        <div class="post">
+          <div class="post-header">
+            <div class="person">
+              <div class="profile">AB</div>
+              <div class="person-info">
+                <h4 class="person-name">Alemu Kassie</h4>
+                <h5 class="post-time sec-text">just now</h5>
+              </div>
+            </div>
+            <div class="post-option" data-id="">
+              <svg
+                class="post-option-btn"
+                xmlns="http://www.w3.org/2000/svg"
+                height="30px"
+                viewBox="0 -960 960 960"
+                width="30px"
+                fill="#14171a"
+              >
+                <path
+                  d="M240-400q-33 0-56.5-23.5T160-480q0-33 23.5-56.5T240-560q33 0 56.5 23.5T320-480q0 33-23.5 56.5T240-400Zm240 0q-33 0-56.5-23.5T400-480q0-33 23.5-56.5T480-560q33 0 56.5 23.5T560-480q0 33-23.5 56.5T480-400Zm240 0q-33 0-56.5-23.5T640-480q0-33 23.5-56.5T720-560q33 0 56.5 23.5T800-480q0 33-23.5 56.5T720-400Z"
+                />
+              </svg>
+              <div class="post-action">
+                <p class="menu-option edit-post-btn" data-id="">Edit post</p>
+                <p class="menu-option del-post-btn" data-id="">Delete post</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="post-content">
+            This is the post content This is the post content This is the post
+            content This is the post content This is the post content This is
+            the post content This is the post content This is the post content
+            This is the post content This is the post content This is the post
+            content This is the post content This is the post content This is
+            the post content This is the post content.
+          </div>
+
+          <div class="post-interaction">
+            <div class="interact-btn like-btn" data-id="">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="25px"
+                viewBox="0 -960 960 960"
+                width="25px"
+                fill="#e0245e"
+              >
+                <path
+                  id="heart-path-1"
+                  data-outline="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"
+                  data-filled="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z"
+                  d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"
+                />
+              </svg>
+              <p class="like-count count">0</p>
+            </div>
+            <div class="interact-btn comment-btn" data-id="">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="25px"
+                viewBox="0 -960 960 960"
+                width="25px"
+                fill="#14171a"
+              >
+                <path
+                  d="M240-400h480v-80H240v80Zm0-120h480v-80H240v80Zm0-120h480v-80H240v80ZM880-80 720-240H160q-33 0-56.5-23.5T80-320v-480q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v720ZM160-320h594l46 45v-525H160v480Zm0 0v-480 480Z"
+                />
+              </svg>
+              <p class="comment-count count">0</p>
+            </div>
+          </div>
+
+          <div class="comment-section" id="comment-1">
+            <div class="comments">
+              Comments
+              <div class="comment">
+                <div class="person">
+                  <div class="profile">AB</div>
+                  <div class="person-info">
+                    <h4 class="person-name">Alemu Kassie</h4>
+                    <h5 class="sec-text">This is comment</h5>
+                    <h5 class="post-time sec-text">just now</h5>
+                  </div>
+                </div>
+              </div>
+
+              <div class="comment">
+                <div class="person">
+                  <div class="profile">AB</div>
+                  <div class="person-info">
+                    <h4 class="person-name">Alemu Kassie</h4>
+                    <h5 class="sec-text">This is comment</h5>
+                    <h5 class="post-time sec-text">just now</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="write-comment">
+              <input
+                class="text-box comment-box"
+                type="text"
+                placeholder="Write a comment..."
+              />
+              <button class="btn submit-comment-btn">Comment</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
