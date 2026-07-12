@@ -95,14 +95,6 @@ The application allows users to create an account, share posts, interact with ot
 
 * MySQL
 
-### Other Tools
-
-* Excalidraw (Project planning)
-* main packages
-  * Express Session
-  * bcrypt
-  * dotenv
-
 ---
 
 ## 🚀 Installation
