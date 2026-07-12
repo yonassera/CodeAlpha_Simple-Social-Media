@@ -278,14 +278,22 @@ app.get("/api/get-posts/:target", async (req, res) => {
         where Posts.user_id = ?
         order by Posts.post_time DESC
         `;
-
+      let postResult;
       const queryString = target == "all" ? queryAllPosts : queryUserPosts;
-      const [postResult] = await connection.query(queryString, [
-        userId,
-        userId,
-        followerList,
-      ]);
-      res.json({ success: true, post: { postResult, userId } });
+      if (userId == target) {
+        postResult = await connection.query(queryString, [
+          loggedUserId,
+          userId,
+        ]);
+      } else {
+        postResult = await connection.query(queryString, [
+          userId,
+          userId,
+          followerList,
+        ]);
+      }
+
+      res.json({ success: true, post: { postResult: postResult[0], userId } });
     } catch (error) {
       console.error("Error: ", error.message);
       res.json({ success: false });
@@ -443,7 +451,7 @@ app.get("/api/get-followers/:target", async (req, res) => {
         result = await connection.query(queryString, [userId, userId]);
       } else {
         result = await connection.query(queryString, [loggedUserId, userId]);
-        console.log(result[0])
+        console.log(result[0]);
       }
 
       res.json({ success: true, data: result[0], currentUser: loggedUserId });
@@ -476,7 +484,7 @@ app.get("/api/get-following/:target", async (req, res) => {
         where Followers.follower_id = ?`;
       const own = userId == loggedUserId;
       let result;
-      if(own) {
+      if (own) {
         result = await connection.query(queryString, [userId, userId]);
       } else {
         result = await connection.query(queryString, [loggedUserId, userId]);
@@ -496,8 +504,11 @@ app.post("/api/follow-user/:id", async (req, res) => {
     try {
       const userId = req.session.uid;
       const followedUser = req.params.id;
-      if(userId == followedUser) {
-        return res.json({success: false, message: "You can't follow your self!"})
+      if (userId == followedUser) {
+        return res.json({
+          success: false,
+          message: "You can't follow your self!",
+        });
       }
       await connection.query(
         "insert into Followers (follower_id, followed_user_id) values (?, ?)",
