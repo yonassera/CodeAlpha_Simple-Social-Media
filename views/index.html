@@ -4,223 +4,31 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home - AlphaNet</title>
-    <link rel="stylesheet" href="../public/css/index.css" />
+    <link rel="stylesheet" href="/css/index.css" />
   </head>
   <body>
-    <div class="setting">
-      <div class="setting-container">
-        <h2>Settings</h2>
-        <form class="edit-profile-form">
-          <h3>Edit Profile</h3>
-          <div class="field">
-            <label for="fname">Full Name</label>
-            <input
-              required
-              type="text"
-              name="fname"
-              id="fname"
-              class="text-box"
-              value="Yonas Sera"
-              placeholder="Enter your full name"
-            />
-          </div>
-          <div class="field">
-            <label for="username">Username</label>
-            <input
-              required
-              type="text"
-              name="username"
-              id="username"
-              class="text-box"
-              value="yonas"
-              placeholder="Enter your username"
-            />
-          </div>
-          <div class="field">
-            <label for="email">Email</label>
-            <input
-              required
-              type="email"
-              name="email"
-              id="email"
-              class="text-box"
-              value="jonassera1996@gmail.com"
-              placeholder="Enter your email"
-            />
-          </div>
-          <div class="field">
-            <label for="bio">Bio</label>
-            <textarea
-              id="bio"
-              name="bio"
-              placeholder="Tell us about your self"
-              class="text-area"
-            >
-Full Stack Developer | Mobile Application Developer</textarea
-            >
-          </div>
-          <button class="btn" style="align-self: flex-start">
-            Save Changes
-          </button>
-        </form>
-
-        <div class="danger-zone">
-          <h2 style="color: red">Danger Zone</h2>
-          <p class="sec-text">
-            Once you delete your account, there is no going back.
-          </p>
-          <button class="btn btn-danger" style="align-self: flex-start">
-            Delete Account
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <div class="toast">This is toast messsage</div>
-
-    <div class="modal">
-      <!-- <div class="popup conf-popup">
-        <svg
-          class="close-popup"
-          xmlns="http://www.w3.org/2000/svg"
-          height="30px"
-          viewBox="0 -960 960 960"
-          width="30px"
-          fill="#657786"
-        >
-          <path
-            d="m336-280-56-56 144-144-144-143 56-56 144 144 143-144 56 56-144 143 144 144-56 56-143-144-144 144Z"
-          />
-        </svg>
-        <div class="popup-content conf-content">
-          <h2>Are you sure?</h2>
-          <p class="conf-msg sec-text">
-            This is the main message of the popup to be diplayed on some cases.
-          </p>
-          <div class="twin-buttons">
-            <button class="btn approve-btn">Yes</button>
-            <button class="btn sec-btn close-btn">No</button>
-          </div>
-        </div>
-      </div> -->
-
-      <!-- <div class="popup edit-post-popup">
-        <div class="popup-header">
-          <h2>Edit Post</h2>
-          <svg
-            class="close-popup"
-            xmlns="http://www.w3.org/2000/svg"
-            height="30px"
-            viewBox="0 -960 960 960"
-            width="30px"
-            fill="#657786"
-          >
-            <path
-              d="m336-280-56-56 144-144-144-143 56-56 144 144 143-144 56 56-144 143 144 144-56 56-143-144-144 144Z"
-            />
-          </svg>
-        </div>
-        <div class="popup-content">
-          <form class="edit-post-form">
-            <textarea class="text-area">
-This is the content of the existing post</textarea
-            >
-            <button class="btn">Save</button>
-          </form>
-        </div>
-      </div> -->
-    </div>
-
-    <div class="header">
-      <div class="header-container">
-        <div class="logo">
-          <div class="logo-img">A</div>
-          <h2 class="logo-txt">AlphaNet</h2>
-        </div>
-
-        <div class="search-bar">
-          <input
-            class="text-box search-box"
-            type="text"
-            placeholder="Search users..."
-          />
-          <div class="popup-menu search-result">
-            <div class="menu-option person">
-              <div class="profile">AB</div>
-              <div class="person-info">
-                <h4 class="person-name">Abebe Kebede</h4>
-                <h5 class="username">@yonas</h5>
-              </div>
-            </div>
-
-            <div class="menu-option person">
-              <div class="profile">AB</div>
-              <div class="person-info">
-                <h4 class="person-name">Alemu Kassie</h4>
-                <h5 class="username">@yonas</h5>
-              </div>
-            </div>
-
-            <div class="menu-option person">
-              <div class="profile">
-                <span class="initial-name" data-id="">AB</span>
-              </div>
-              <div class="person-info">
-                <h4 class="person-name">Bereket Simeneh</h4>
-                <h5 class="username">@yonas</h5>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="nav-btn-container">
-          <div class="nav-btn">
-            <svg
-              class="home-btn"
-              xmlns="http://www.w3.org/2000/svg"
-              height="30px"
-              viewBox="0 -960 960 960"
-              width="30px"
-              fill="#1da1f2"
-            >
-              <path
-                d="M160-120v-480l320-240 320 240v480H560v-280H400v280H160Z"
-              />
-            </svg>
-
-            <div class="profile profile-btn" data-id="">YS</div>
-          </div>
-          <div class="popup-menu profile-menu">
-            <div class="menu-option">My Profile</div>
-            <div class="menu-option">Setting</div>
-            <div class="menu-option">Signout</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
     <div class="main">
       <div class="profile-display">
         <div class="profile-container">
           <div class="profile-banner"></div>
           <div class="profile-icon-container">
-            <div class="profile profile-icon" data-id="">YS</div>
+            <div class="profile profile-icon profile-initials"></div>
           </div>
           <div class="profile-info">
-            <div class="person-name profile-person-name">Yonas Sera</div>
-            <div class="username profile-username">@yonas</div>
+            <div class="person-name profile-person-name"></div>
+            <div class="username profile-username"></div>
             <br />
             <div class="profile-stat">
               <div class="stat post-stat">
-                <p class="post-count">1</p>
+                <p class="post-count"></p>
                 <p class="sec-text">posts</p>
               </div>
               <div class="stat follower-stat">
-                <p class="follower-count">1</p>
+                <p class="follower-count"></p>
                 <p class="sec-text">followers</p>
               </div>
               <div class="stat following-stat">
-                <p class="following-count">1</p>
+                <p class="following-count"></p>
                 <p class="sec-text">following</p>
               </div>
             </div>
@@ -231,147 +39,24 @@ This is the content of the existing post</textarea
 
       <div class="feed">
         <div class="create-post-container">
-          <h2>Create a Post</h2>
-          <form>
+          <h2 id="create-post-title">Create a Post</h2>
+          <form class="create-post-form">
             <textarea
-              class="text-area"
+              required
+              class="text-area create-post-field"
               name="post"
               placeholder="What is on your mind?"
             ></textarea>
             <button class="btn post-btn">Post</button>
           </form>
         </div>
-        <div class="posts">
-          <div class="post">
-            <div class="post-header">
-              <div class="person">
-                <div class="profile">AB</div>
-                <div class="person-info">
-                  <h4 class="person-name">Alemu Kassie</h4>
-                  <h5 class="post-time sec-text">just now</h5>
-                </div>
-              </div>
-              <div class="post-option" data-id="">
-                <svg
-                  class="post-option-btn"
-                  xmlns="http://www.w3.org/2000/svg"
-                  height="30px"
-                  viewBox="0 -960 960 960"
-                  width="30px"
-                  fill="#14171a"
-                >
-                  <path
-                    d="M240-400q-33 0-56.5-23.5T160-480q0-33 23.5-56.5T240-560q33 0 56.5 23.5T320-480q0 33-23.5 56.5T240-400Zm240 0q-33 0-56.5-23.5T400-480q0-33 23.5-56.5T480-560q33 0 56.5 23.5T560-480q0 33-23.5 56.5T480-400Zm240 0q-33 0-56.5-23.5T640-480q0-33 23.5-56.5T720-560q33 0 56.5 23.5T800-480q0 33-23.5 56.5T720-400Z"
-                  />
-                </svg>
-                <div class="post-action">
-                  <p class="menu-option edit-post-btn" data-id="">Edit post</p>
-                  <p class="menu-option del-post-btn" data-id="">Delete post</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="post-content">
-              This is the post content This is the post content This is the post
-              content This is the post content This is the post content This is
-              the post content This is the post content This is the post content
-              This is the post content This is the post content This is the post
-              content This is the post content This is the post content This is
-              the post content This is the post content.
-            </div>
-
-            <div class="post-interaction">
-              <div class="interact-btn like-btn" data-id="">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  height="25px"
-                  viewBox="0 -960 960 960"
-                  width="25px"
-                  fill="#e0245e"
-                >
-                  <path
-                    id="heart-path-1"
-                    data-outline="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"
-                    data-filled="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z"
-                    d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"
-                  />
-                </svg>
-                <p class="like-count count">0</p>
-              </div>
-              <div class="interact-btn comment-btn" data-id="">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  height="25px"
-                  viewBox="0 -960 960 960"
-                  width="25px"
-                  fill="#14171a"
-                >
-                  <path
-                    d="M240-400h480v-80H240v80Zm0-120h480v-80H240v80Zm0-120h480v-80H240v80ZM880-80 720-240H160q-33 0-56.5-23.5T80-320v-480q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v720ZM160-320h594l46 45v-525H160v480Zm0 0v-480 480Z"
-                  />
-                </svg>
-                <p class="comment-count count">0</p>
-              </div>
-            </div>
-
-            <div class="comment-section" id="comment-1">
-              <div class="comments">
-                Comments
-                <div class="comment">
-                  <div class="person">
-                    <div class="profile">AB</div>
-                    <div class="person-info">
-                      <h4 class="person-name">Alemu Kassie</h4>
-                      <h5 class="sec-text">This is comment</h5>
-                      <h5 class="post-time sec-text">just now</h5>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="comment">
-                  <div class="person">
-                    <div class="profile">AB</div>
-                    <div class="person-info">
-                      <h4 class="person-name">Alemu Kassie</h4>
-                      <h5 class="sec-text">This is comment</h5>
-                      <h5 class="post-time sec-text">just now</h5>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="write-comment">
-                <input
-                  class="text-box comment-box"
-                  type="text"
-                  placeholder="Write a comment..."
-                />
-                <button class="btn submit-comment-btn">Comment</button>
-              </div>
-            </div>
-          </div>
+        <div>
+          <div class="post-title">Posts</div>
+          <div class="posts"></div>
         </div>
       </div>
     </div>
-    <script>
-      document.querySelector(".like-btn").addEventListener("click", () => {
-        const existing = document
-          .getElementById("heart-path-1")
-          .getAttribute("d");
-        const outline = document
-          .getElementById("heart-path-1")
-          .getAttribute("data-outline");
-        const filled = document
-          .getElementById("heart-path-1")
-          .getAttribute("data-filled");
-
-        if (existing == outline) {
-          document.getElementById("heart-path-1").setAttribute("d", filled);
-        } else if (existing == filled) {
-          document.getElementById("heart-path-1").setAttribute("d", outline);
-        }
-      });
-
-      function openPopup(title, msg, type, url) {}
-    </script>
+    <script src="/js/util.js"></script>
+    <script src="/js/index.js"></script>
   </body>
 </html>
