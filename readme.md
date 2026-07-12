@@ -1,67 +1,80 @@
-# 🛒 Simple Social Media
+# 🌐 Mini Social Media
 
-A full-stack e-commerce web application built using **Node.js**, **Express.js**, **MySQL**, **HTML**, **CSS**, and **JavaScript**.
+A full-stack social media web application built using **Node.js**, **Express.js**, **MySQL**, **HTML**, **CSS**, and **JavaScript**.
 
-The application is a minimal social media system that allows people to post, interact(like, comment, search and follow users), browser profiles and other features
-
-The application allows customers to browse products, manage a shopping cart, create an account, and place orders. It also includes an admin dashboard for managing products and users.
+The application allows users to create an account, share posts, interact with other users through likes, comments, and follows, and manage their own profile.
 
 ---
 
 ## 📸 Screenshots
 
-### Home page
+### Register
 
-![Home](screenshots/hero.png)
+![Home](screenshots/register.png)
 
-### Product Listing
+### Login
 
-![Home](screenshots/product-listings.png)
+![Profile](screenshots/login.png)
 
-### Product Page
+### Home Page
 
-![Home](screenshots/product-page.png)
+![home](screenshots/home.png)
+![edit](screenshots/home-edit-post.png)
+![search](screenshots/home-search-user.png)
 
-### Carts
+### Account Setting
 
-![Home](screenshots/carts.png)
+![Settings](screenshots/profile-setting.png)
+![delete](screenshots/setting-delete-account.png)
 
-### Admin - Products
+### Profile Setting
 
-![Home](screenshots/admin-products.png)
-
-### Admin - Users
-
-![Home](screenshots/admin-users.png)
-
+![profile](screenshots/profile.png)
+![follower](screenshots/profile-follower.png)
 ---
 
 ## ✨ Features
 
-### Customer
+### Authentication
 
-* User registration and login/logout
-* Browse all products
-* Search products
-* Filter by category
-* View product details
-* Add products to cart
-* Update cart quantities
-* Remove products from cart
-* Persistent shopping cart
-* Checkout Simulation
+* User registration
+* User login/logout
 
-### Admin
+### Posts
 
-* Secure admin authentication
-* Add new products
-* Edit existing products
-* Delete products
-* Product stats (Total products, Total Sales)
-* View registered users
-* Suspend Users
-* Delete Users
-* User stats (Total customers, Suspended customers, Active customers)
+* Create posts
+* Browse posts
+* Edit own posts
+* Delete own posts
+* Like posts
+* Comment on posts
+
+### Profiles
+
+* View your own profile
+* View other users' profiles
+* Edit profile information
+* Delete account
+* View user statistics
+  * Number of posts
+  * Followers
+  * Following
+* Follow and unfollow users
+
+### User Discovery
+
+* Search users
+* Navigate to user profiles from:
+  * Posts
+  * Search results
+  * Followers list
+  * Following list
+
+### Followers
+
+* View followers list
+* View following list
+* Follow or unfollow users directly from the lists
 
 ---
 
@@ -84,12 +97,11 @@ The application allows customers to browse products, manage a shopping cart, cre
 
 ### Other Tools
 
-* Excalidraw (For sketching the structure)
-* ChatGPT (For generating image for the design)
-* Multer (image uploads)
-* Express Session
-* bcrypt
-* dotenv
+* Excalidraw (Project planning)
+* main packages
+  * Express Session
+  * bcrypt
+  * dotenv
 
 ---
 
@@ -98,16 +110,16 @@ The application allows customers to browse products, manage a shopping cart, cre
 Clone the repository.
 
 ```bash
-git clone https://github.com/yonassera/Alpha-E-commerce-Site.git
+git clone https://github.com/yonassera/Simple-Social-Media.git
 ```
 
 Move into the project folder.
 
 ```bash
-cd Alpha-E-commerce-Site
+cd Simple-Social-Media
 ```
 
-Install dependencies (NodeJs Must be installed first).
+Install dependencies (Node.js must be installed first).
 
 ```bash
 npm install
@@ -121,33 +133,24 @@ SESSION_SECRET=%%$@hbjbbjkbkv@bjKJBJK
 DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=123456
-DB_NAME=alpha_ecommerce_database
+DB_NAME=social_media
 ```
 
 ## Database Setup
 
-After running the database server, import the database schema and sample data.
+Run MySQL server, then
 
 ### Option 1: Using the MySQL Command Line
 
-Run the following commands:
-
-```bash
-mysql -u root -p < database/alpha_ecommerce_database.sql
-mysql -u root -p < database/data.sql
+```sql
+mysql -u root -p < database/social_media.
 ```
-
-The first command creates the database and all required tables. The second command imports the sample data.
-
 ### Option 2: Using MySQL Workbench
 
 1. Open MySQL Workbench.
 2. Connect to your MySQL server.
-3. Open `database/alpha_ecommerce_database.sql`.
+3. Open `database/social_media.sql`.
 4. Click the **Execute** button (⚡).
-5. Open `database/data.sql`.
-6. Click the **Execute** button (⚡) again.
-7. The database, tables, and sample data will be imported.
 
 Start the server.
 
@@ -155,34 +158,11 @@ Start the server.
 npm run start
 ```
 
-Create Admin Account
-
-```bash
-node scripts/createAdmin.js
-```
-Email: admin@gmail.com
-Password: 123456
-
 Open your browser.
 
 ```
 http://localhost:4000
 ```
-
-
----
-
-## 📌 Future Improvements
-
-* Payment gateway integration
-* Order history
-* Wishlist
-* Product reviews
-* Email verification
-* Password reset
-* Product ratings
-* Pagination
-* Better search and filtering
 
 ---
 
