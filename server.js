@@ -67,7 +67,7 @@ app.use(
     resave: false,
     saveUninitialized: false,
     cookie: {
-      secure: isVercel,
+      secure: "auto",
       httpOnly: true,
       sameSite: "lax",
       maxAge: 1000 * 60 * 60 * 24 * 7,
@@ -229,10 +229,16 @@ app.post("/api/login", upload.none(), async (req, res) => {
         return res.json({ success: true });
       } else {
         console.error("Session error: ", error.message);
+        return res
+          .status(500)
+          .json({ success: false, message: "Failed to save session." });
       }
     });
   } catch (error) {
     console.error("Error: ", error.message);
+    return res
+      .status(500)
+      .json({ success: false, message: "Something went wrong." });
   }
 });
 
