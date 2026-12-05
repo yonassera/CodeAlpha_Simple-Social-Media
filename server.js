@@ -5,36 +5,80 @@ import mysql from "mysql2/promise";
 import multer from "multer";
 import bcrypt from "bcrypt";
 import session from "express-session";
+import MySQLStoreFactory from "express-mysql-session";
 
 const app = express();
 const PORT = process.env.PORT ?? 4000;
 const __dirname = import.meta.dirname;
+const isVercel = Boolean(process.env.VERCEL);
 
+function buildDbConfig() {
+  if (process.env.DATABASE_URL) {
+    const dbUrl = new URL(process.env.DATABASE_URL);
+    const sslMode = dbUrl.searchParams.get("ssl-mode");
+    const useSsl =
+      sslMode === "REQUIRED" ||
+      sslMode === "VERIFY_CA" ||
+      sslMode === "VERIFY_IDENTITY" ||
+      process.env.DB_SSL === "true";
+
+    return {
+      host: dbUrl.hostname,
+      port: Number(dbUrl.port) || 3306,
+      user: decodeURIComponent(dbUrl.username),
+      password: decodeURIComponent(dbUrl.password),
+      database: dbUrl.pathname.replace(/^\//, ""),
+      ssl: useSsl ? { rejectUnauthorized: false } : undefined,
+      waitForConnections: true,
+      connectionLimit: 10,
+      queueLimit: 0,
+    };
+  }
+
+  return {
+    host: process.env.DB_HOST,
+    port: Number(process.env.DB_PORT) || 3306,
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    database: process.env.DB_NAME,
+    ssl: process.env.DB_SSL === "true" ? { rejectUnauthorized: false } : undefined,
+    waitForConnections: true,
+    connectionLimit: 10,
+    queueLimit: 0,
+  };
+}
+
+const connection = mysql.createPool(buildDbConfig());
+
+const MySQLStore = MySQLStoreFactory(session);
+const sessionStore = new MySQLStore(
+  {
+    createDatabaseTable: true,
+  },
+  connection,
+);
+
+app.set("trust proxy", 1);
 app.use(express.static(path.join(__dirname, "public")));
 app.use(
   session({
-    secret: process.env.SESSION_SECRET,
+    secret: process.env.SESSION_SECRET || "fallback-dev-secret",
+    store: sessionStore,
     resave: false,
     saveUninitialized: false,
+    cookie: {
+      secure: isVercel,
+      httpOnly: true,
+      sameSite: "lax",
+      maxAge: 1000 * 60 * 60 * 24 * 7,
+    },
   }),
 );
 const upload = multer();
 
-let connection;
-try {
-  connection = await mysql.createConnection({
-    host: process.env.DB_HOST,
-    user: process.env.DB_USER,
-    password: process.env.DB_PASSWORD,
-    database: process.env.DB_NAME,
-  });
-} catch (error) {
-  console.error("Database connection error: ", error);
-}
-
 app.get("/register", (req, res) => {
   if (req.session.uid) {
-    return res.sendFile(path.join(__dirname, "public/index.html"));
+    return res.sendFile(path.join(__dirname, "views/index.html"));
   }
   res.sendFile(path.join(__dirname, "views/register.html"));
 });
@@ -659,4 +703,8 @@ app.delete("/api/delete-post/:postId", async (req, res) => {
   }
 });
 
-app.listen(PORT, () => console.log("Server is running at port ", PORT));
+if (!isVercel) {
+  app.listen(PORT, () => console.log("Server is running at port ", PORT));
+}
+
+export default app;
