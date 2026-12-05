@@ -373,7 +373,7 @@ function displayPosts(post) {
   if (!thereIsaPost) {
     postHtml = `
     <div class="no-posts-container">
-      <img src="/images/nopost.png" width="100px" style="border-radius: 20px"/>
+      <img src="https://res.cloudinary.com/bi4wfnj9/image/upload/v1796467176/nopost.png" width="100px" style="border-radius: 20px"/>
       <h2>No posts yet!</h2>
     </div>
     `;
